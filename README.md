@@ -48,3 +48,26 @@ Work through GitHub issues and the shared Titan Zero project coordination workfl
 - [Skilled](https://github.com/Masterleeaus/Skilled) — approved cleaning knowledge donor
 
 Product site: https://titanzero.io · Connected application: https://titanzero.pro
+
+## Product specification and delivery map
+
+Directory-facing title: Titan Checklists — Cleaning Checklists & Quality Control. Proposed tags: cleaning checklist, inspection, quality control, job checklist, cleaning.
+
+- C01 foundation: standalone local checklist/inspection store, role-specific permissions, versioned migration and source audit.
+- C02 templates: editable regular, deep, bond and office templates, room/surface task, expected outcome, required/optional/not applicable, evidence requirements, exclusions and approved provenance; freeze versions for completion.
+- C03 execution: mobile staff checklist and printable report, assignment, timestamps, completed/not done/N/A with reason, exception notes, progress, interrupted session recovery and concurrent changes; no calendar or CRM.
+- C04 QA: private consented before/after media, defect severity, rectification assignment and reinspection, supervisor/customer acknowledgement; distinguish self-reported completion from verified evidence; no safety or competency certification.
+- C05 hosted trial: selected completion evidence → native QA gap review, corrective actions and optional invoice draft using existing #722/#800/#684; no issue/payment or duplicate job. One shared completion trial key with Money if same workflow.
+- C06 release: privacy, access/retention, accessible mobile and print, network-denied and sibling coexistence; independently useful even without paid trial.
+
+Native source: [job readiness](https://github.com/Masterleeaus/Titan-Zero/blob/main/server/modules/business/job-completion-readiness.mjs), [completion outcome](https://github.com/Masterleeaus/Titan-Zero/blob/main/server/modules/business/job-completion-outcome.mjs), [completion runner](https://github.com/Masterleeaus/Titan-Zero/blob/main/server/workforce/smart-tasks/job-completion-runner.ts), [#722](https://github.com/Masterleeaus/Titan-Zero/issues/722), [#800](https://github.com/Masterleeaus/Titan-Zero/issues/800).
+
+## Five-plugin acquisition contract — 19 December 2026
+
+The suite is Scheduling & Enquiries Manager → Titan Quotes → Titan Checklists → Titan Money → Titan Safety (proposed sequential release order). Each plugin is independently useful and permanently free locally. Scheduling remains the primary release; any customer can upgrade there to the full native Titan Zero plan without installing siblings. No fifth subscription, local trialware, mandatory account, tracking, remote licence or public API dependency.
+
+Use the existing Scheduling [pairing contract](https://github.com/Masterleeaus/Scheduling-Enquiries-Manager/blob/main/docs/CENTRAL-COMPANY-PAIRING.md) and [signed entitlements](https://github.com/Masterleeaus/Scheduling-Enquiries-Manager/blob/main/docs/AI-SERVICES-ENTITLEMENT-AND-DOWNGRADE.md) as the SDK baseline. Proposed shared `titanzero_site_connection` metadata, separate protected credentials, versioned namespaced bundled SDK, migration from verified legacy pairing without forced re-pair, explicit plugin-specific consent and scopes, one canonical company/site identity, one subscription and company-wide trial/budget ledger. No duplicate cron, sync or record writers; uninstall one plugin without disconnecting siblings. Local standalone functions continue after expiry, outage or disconnect; never silently duplicate an uncertain remote write. Native Titan Zero owns connected business records, AI and financial effects. Existing Assistant A$79 BYOK/A$99 managed and Team A$199 BYOK/A$249 managed; managed provider-cost allowances A$20/A$50 monthly, customer-funded communications. No new workflow pricing authorized.
+
+Trial design: opt-in genuine hosted service, proposed 10 successful usable drafts per approved workflow after funding and review, atomic reservation, bounded retries, actual provider-cost accounting, no quota reset across sites/plugins for same business, human review/export only; no trial send, issue, booking, payment or autonomy. ROI receipts report actual delivered drafts, separately measured/estimated time savings, potential vs accepted vs collected amounts, no invented ROI. Local feature availability never changes. See [suite #1121](https://github.com/Masterleeaus/Titan-Zero/issues/1121), [trials #1120](https://github.com/Masterleeaus/Titan-Zero/issues/1120), [workflow products #1113](https://github.com/Masterleeaus/Titan-Zero/issues/1113), [billing #707](https://github.com/Masterleeaus/Titan-Zero/issues/707) and [admission #1089](https://github.com/Masterleeaus/Titan-Zero/issues/1089).
+
+Track source provenance, test evidence and PRs per issue. Use the Universal Workspace project coordination process (do not publish private URLs). Verify local network-denied, coexistence, uninstall, signed authorization, tenant isolation, privacy, accessibility and WordPress Plugin Check. Sequential submission only after earlier release, owner approval and actual review; no approval implied.
